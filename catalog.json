@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-11",
+  "plugins": [
+    {
+      "id": "lemon.ai-recommend",
+      "name": "AI 音乐推荐与歌单管家",
+      "version": "1.0.1",
+      "description": "结合本地曲库与听歌历史，接入 OpenAI 兼容接口生成每日推荐与心情/场景歌单，支持一键保存为柠檬歌单，自带 Asia/Shanghai 按日 Token 限额账本与全链路凭据脱敏。",
+      "capabilities": [
+        "aiRecommend"
+      ],
+      "zipUrl": "https://github.com/ydddj/lemon-music-plugins/releases/download/v2026.12.11/lemon.ai-recommend-1.0.1.zip",
+      "homepage": "https://github.com/ydddj/lemon-music-plugins/tree/main/plugins/lemon.ai-recommend",
+      "sha256": "c6765b0d6de4ea206bcaaa837b930f0f55e32b991a557a455ccfb53c406adb25"
+    },
+    {
+      "id": "lemon.cast-dlna",
+      "name": "DLNA 投屏增强",
+      "version": "1.0.2",
+      "description": "标准 DLNA / UPnP 外部投屏与队列托管续播，支持 SSDP 发现、Docker bridge 手动设备探测、自定义 LAN publicBaseUrl、音量/进度控制与按需短时效签票",
+      "capabilities": [
+        "castDlna"
+      ],
+      "zipUrl": "https://github.com/ydddj/lemon-music-plugins/releases/download/v2026.12.11/lemon.cast-dlna-1.0.2.zip",
+      "homepage": "https://github.com/ydddj/lemon-music-plugins/tree/main/plugins/lemon.cast-dlna",
+      "sha256": "b7f1cb1310327af46d7d5c052762b4c456b7970b857a5b35fd59f0b3be1c2f0e"
+    },
+    {
+      "id": "lemon.chart-sync",
+      "name": "追更与边听边存",
+      "version": "2.3.0",
+      "description": "多平台榜单定时追更、边听边存与收藏自动入库：支持本地曲库查重、音质门槛合规下载、Dry-run 试跑预览、Lemon 歌单后端直写与 .m3u8 原子生成，以及基于宿主受控事件钩子的精细化播放/收藏自动入库与全量审计。",
+      "capabilities": [
+        "chartSync",
+        "teeSave"
+      ],
+      "zipUrl": "https://github.com/ydddj/lemon-music-plugins/releases/download/v2026.12.11/lemon.chart-sync-2.3.0.zip",
+      "homepage": "https://github.com/ydddj/lemon-music-plugins/tree/main/plugins/lemon.chart-sync",
+      "sha256": "20cfa8b1c44ecb70d46245ad292eb7a5c69f2fc8a8dca60b5207eaa0eded952b"
+    },
+    {
+      "id": "lemon.library-studio",
+      "name": "曲库治理中心",
+      "version": "1.4.0",
+      "description": "统一曲库治理中心：增量自动补全标签与繁转简/乱码修复、待整理入库（Inbox 隔离刮削写标与跨挂载归类）、毫秒级曲库元数据健康巡检、重复曲目智能去重与受控安全回收站、M3U/M3U8/CSV/JSON 外部歌单导入增强",
+      "capabilities": [
+        "libraryStudio",
+        "libraryCleaner",
+        "autoTagger"
+      ],
+      "zipUrl": "https://github.com/ydddj/lemon-music-plugins/releases/download/v2026.12.11/lemon.library-studio-1.4.0.zip",
+      "homepage": "https://github.com/ydddj/lemon-music-plugins/tree/main/plugins/lemon.library-studio",
+      "sha256": "5c0b9326ac414646ab8264e09a41e85079dcb8464180cf73cc1fe23744f9e8a3"
+    },
+    {
+      "id": "lemon.netease-sync",
+      "name": "网易云歌单同步",
+      "version": "1.0.1",
+      "description": "对接自建或外置 NeteaseCloudMusicApi 兼容服务，支持二维码扫码登录、拉取红心/自建/收藏歌单、本地曲库归一化模糊匹配，以及幂等同步至柠檬歌单与可选红心去重合并。",
+      "capabilities": [
+        "neteaseSync"
+      ],
+      "zipUrl": "https://github.com/ydddj/lemon-music-plugins/releases/download/v2026.12.11/lemon.netease-sync-1.0.1.zip",
+      "homepage": "https://github.com/ydddj/lemon-music-plugins/tree/main/plugins/lemon.netease-sync",
+      "sha256": "841030eef08e04618e90d6d96479f6f59babd5cf57ce6e929c29f23f7f98782e"
+    }
+  ]
+}
