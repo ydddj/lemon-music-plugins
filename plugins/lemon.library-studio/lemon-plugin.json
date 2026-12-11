@@ -1,0 +1,25 @@
+{
+  "id": "lemon.library-studio",
+  "name": "曲库治理中心",
+  "version": "1.4.0",
+  "description": "统一曲库治理中心：增量自动补全标签与繁转简/乱码修复、待整理入库（Inbox 隔离刮削写标与跨挂载归类）、毫秒级曲库元数据健康巡检、重复曲目智能去重与受控安全回收站、M3U/M3U8/CSV/JSON 外部歌单导入增强",
+  "engines": {
+    "lemonPlugin": 1
+  },
+  "main": "index.js",
+  "permissions": [
+    "routes",
+    "ui.routes",
+    "library.read",
+    "library.write",
+    "settings.read",
+    "settings.write"
+  ],
+  "contributes": {
+    "capabilities": [
+      "libraryStudio",
+      "libraryCleaner",
+      "autoTagger"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "lemon.netease-sync",
+  "name": "网易云歌单同步",
+  "version": "1.0.1",
+  "description": "对接自建或外置 NeteaseCloudMusicApi 兼容服务，支持二维码扫码登录、拉取红心/自建/收藏歌单、本地曲库归一化模糊匹配，以及幂等同步至柠檬歌单与可选红心去重合并。",
+  "author": "Lemon Music Plugins",
+  "main": "index.js",
+  "engines": {
+    "lemonPlugin": 1
+  },
+  "permissions": [
+    "net",
+    "routes",
+    "ui.routes",
+    "library.read",
+    "settings.read",
+    "settings.write"
+  ],
+  "contributes": {
+    "capabilities": [
+      "neteaseSync"
+    ]
+  }
+}

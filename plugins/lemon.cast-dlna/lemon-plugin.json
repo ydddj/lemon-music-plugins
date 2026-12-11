@@ -1,0 +1,23 @@
+{
+  "id": "lemon.cast-dlna",
+  "name": "DLNA 投屏增强",
+  "version": "1.0.2",
+  "description": "标准 DLNA / UPnP 外部投屏与队列托管续播，支持 SSDP 发现、Docker bridge 手动设备探测、自定义 LAN publicBaseUrl、音量/进度控制与按需短时效签票",
+  "engines": {
+    "lemonPlugin": 1
+  },
+  "main": "index.js",
+  "permissions": [
+    "net",
+    "routes",
+    "ui.routes",
+    "library.read",
+    "settings.read",
+    "settings.write"
+  ],
+  "contributes": {
+    "capabilities": [
+      "castDlna"
+    ]
+  }
+}

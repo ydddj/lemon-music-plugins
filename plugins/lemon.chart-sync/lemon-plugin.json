@@ -1,0 +1,27 @@
+{
+  "id": "lemon.chart-sync",
+  "name": "追更与边听边存",
+  "version": "2.3.0",
+  "description": "多平台榜单定时追更、边听边存与收藏自动入库：支持本地曲库查重、音质门槛合规下载、Dry-run 试跑预览、Lemon 歌单后端直写与 .m3u8 原子生成，以及基于宿主受控事件钩子的精细化播放/收藏自动入库与全量审计。",
+  "engines": {
+    "lemonPlugin": 1
+  },
+  "main": "index.js",
+  "permissions": [
+    "routes",
+    "ui.routes",
+    "events.play",
+    "events.library",
+    "library.read",
+    "library.write",
+    "settings.read",
+    "settings.write",
+    "download.enqueue"
+  ],
+  "contributes": {
+    "capabilities": [
+      "chartSync",
+      "teeSave"
+    ]
+  }
+}

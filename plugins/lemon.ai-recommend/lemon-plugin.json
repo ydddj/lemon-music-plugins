@@ -1,0 +1,23 @@
+{
+  "id": "lemon.ai-recommend",
+  "name": "AI 音乐推荐与歌单管家",
+  "version": "1.0.1",
+  "description": "结合本地曲库与听歌历史，接入 OpenAI 兼容接口生成每日推荐与心情/场景歌单，支持一键保存为柠檬歌单，自带 Asia/Shanghai 按日 Token 限额账本与全链路凭据脱敏。",
+  "engines": {
+    "lemonPlugin": 1
+  },
+  "main": "index.js",
+  "permissions": [
+    "net",
+    "routes",
+    "ui.routes",
+    "library.read",
+    "settings.read",
+    "settings.write"
+  ],
+  "contributes": {
+    "capabilities": [
+      "aiRecommend"
+    ]
+  }
+}
