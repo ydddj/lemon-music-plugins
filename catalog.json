@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-16",
   "plugins": [
     {
       "id": "lemon.ai-recommend",
@@ -42,16 +42,16 @@
     {
       "id": "lemon.library-studio",
       "name": "曲库治理中心",
-      "version": "1.4.0",
+      "version": "1.4.3",
       "description": "统一曲库治理中心：增量自动补全标签与繁转简/乱码修复、待整理入库（Inbox 隔离刮削写标与跨挂载归类）、毫秒级曲库元数据健康巡检、重复曲目智能去重与受控安全回收站、M3U/M3U8/CSV/JSON 外部歌单导入增强",
       "capabilities": [
         "libraryStudio",
         "libraryCleaner",
         "autoTagger"
       ],
-      "zipUrl": "https://github.com/ydddj/lemon-music-plugins/releases/download/v2026.12.11/lemon.library-studio-1.4.0.zip",
+      "zipUrl": "https://github.com/ydddj/lemon-music-plugins/releases/download/lemon.library-studio-v1.4.3/lemon.library-studio-1.4.3.zip",
       "homepage": "https://github.com/ydddj/lemon-music-plugins/tree/main/plugins/lemon.library-studio",
-      "sha256": "5c0b9326ac414646ab8264e09a41e85079dcb8464180cf73cc1fe23744f9e8a3"
+      "sha256": "70a4df3c128f34b4a76b1eaad6d12dca150a050b7844b73a242ba51606d19994"
     },
     {
       "id": "lemon.netease-sync",
